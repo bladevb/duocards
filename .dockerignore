@@ -11,5 +11,3 @@ var/
 docs/
 deploy/
 *.md
-!CREDITS.md
-!LICENSE

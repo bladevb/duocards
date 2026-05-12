@@ -1,6 +1,6 @@
 {
-  "name": "Couplecards",
-  "short_name": "Couplecards",
+  "name": "Duocards",
+  "short_name": "Duocards",
   "description": "Selbst gehostete Web-App, mit der Paare Aktivitätskarten ziehen, um aus der Routine auszubrechen und den Alltag aufzulockern.",
   "start_url": "/",
   "scope": "/",

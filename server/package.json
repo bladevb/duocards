@@ -3,7 +3,7 @@
   "version": "1.6.2",
   "private": true,
   "type": "module",
-  "description": "Couplecards backend — Fastify + node:sqlite",
+  "description": "Duocards backend -- Fastify + node:sqlite",
   "engines": {
     "node": ">=24.0.0"
   },
