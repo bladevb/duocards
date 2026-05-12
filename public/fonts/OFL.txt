@@ -1,0 +1,5 @@
+This folder ships open source fonts released under the SIL Open Font License v1.1. The full OFL text is available at https://openfontlicense.org/.
+
+Bundled fonts:
+
+The unmodified OFL text applies to each font in this directory. See the respective upstream repositories for attribution and derivative rules.
